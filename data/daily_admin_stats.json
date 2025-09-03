@@ -1,0 +1,27 @@
+{
+  "2025-08-09": {
+    "products_disposed": 2,
+    "total_carbon_reduced": 1.588,
+    "total_points_issued": 356,
+    "total_weight_processed": 0.8717,
+    "materials_breakdown": {
+      "plastic": 2
+    },
+    "categories_breakdown": {
+      "Produce": 1,
+      "Beverage": 1
+    }
+  },
+  "2025-09-03": {
+    "products_disposed": 1,
+    "total_carbon_reduced": 1.438,
+    "total_points_issued": 241,
+    "total_weight_processed": 0.7188,
+    "materials_breakdown": {
+      "plastic": 1
+    },
+    "categories_breakdown": {
+      "Beverage": 1
+    }
+  }
+}

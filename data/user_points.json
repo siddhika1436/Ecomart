@@ -1,0 +1,61 @@
+{
+  "username": {
+    "total_points": 0,
+    "total_carbon_saved": 0.0,
+    "total_weight_recycled": 0.0,
+    "sustainability_impact": 0.0,
+    "recycling_history": []
+  },
+  "Siddhika14": {
+    "total_points": 356,
+    "recycling_history": [
+      {
+        "product_id": "P1000",
+        "product_name": "Seasonal Fruits Small",
+        "category": "Produce",
+        "weight": 193.7,
+        "material": "plastic",
+        "carbon_footprint": 0.232,
+        "recyclability_score": 0.7,
+        "sustainability_score": 0.76135,
+        "green_points": 124,
+        "timestamp": "2025-08-09T00:22:15.092379"
+      },
+      {
+        "product_id": "P1003",
+        "product_name": "Soft Drink Large",
+        "category": "Beverage",
+        "weight": 678.0,
+        "material": "plastic",
+        "carbon_footprint": 1.356,
+        "recyclability_score": 0.8,
+        "sustainability_score": 0.69796,
+        "green_points": 232,
+        "timestamp": "2025-08-09T00:55:32.374803"
+      }
+    ],
+    "total_carbon_saved": 1.588,
+    "total_weight_recycled": 0.8717,
+    "sustainability_impact": 1.4593099999999999
+  },
+  "Deepali": {
+    "total_points": 241,
+    "recycling_history": [
+      {
+        "product_id": "P1004",
+        "product_name": "Premium Juice Large",
+        "category": "Beverage",
+        "weight": 718.8,
+        "material": "plastic",
+        "carbon_footprint": 1.438,
+        "recyclability_score": 0.8,
+        "sustainability_score": 0.6906,
+        "green_points": 241,
+        "timestamp": "2025-09-03T18:26:45.704824"
+      }
+    ],
+    "total_carbon_saved": 1.438,
+    "total_weight_recycled": 0.7188,
+    "sustainability_impact": 0.6906
+  }
+}

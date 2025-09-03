@@ -1,0 +1,24 @@
+{
+  "users": [
+    {
+      "username": "Siddhika",
+      "password": "hashed_password_here",
+      "role": "user"
+    },
+    {
+      "username": "mugdha",
+      "password": "hashed_password_here",
+      "role": "admin"
+    },
+    {
+      "username": "Siddhika14",
+      "password": "c7d4a8dec6ee261f0eeedf3532da47b947de5d05f4d0ca067ab83a176f3151c6",
+      "role": "user"
+    },
+    {
+      "username": "Deepali",
+      "password": "6a6e9b8dbfdaf880e130b71f7d0f56c7bee9ec6f6e275f6ecd4c3f0913e3b4d6",
+      "role": "user"
+    }
+  ]
+}
